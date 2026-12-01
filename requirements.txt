@@ -1,5 +1,5 @@
 validators==0.36.0
 rfeed==1.1.1
-ConfigArgParse==1.9.0
+ConfigArgParse==1.10.2
 
 git+https://github.com/cesaralba/CAPcore-python@develop
